@@ -1,0 +1,15 @@
+﻿@{
+    Layout = "~/Views/Panel/_PanelLayout.cshtml";
+    ViewData["Title"] = "Продукты";
+}
+
+<div class="breadcrumb-main">
+    <div class="breadcrumb-container clearfix">
+        <h1 class="page-title">Панель управления</h1>
+        <ul class="breadcrumb">
+            <li><a asp-action="Index" asp-controller="Panel">Главная</a></li>
+            <li><a asp-action="Dishes" asp-controller="Dish" class="list-group-item">Продукты</a></li>
+            <li><a asp-action="Orders" asp-controller="Order" class="list-group-item">Заказы</a></a></li>
+        </ul>
+    </div>
+</div>

@@ -1,0 +1,11 @@
+﻿@model string
+
+<h2>Создать роль</h2>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label>Название роли</label>
+        <input type="text" name="roleName" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-success">Создать</button>
+</form>

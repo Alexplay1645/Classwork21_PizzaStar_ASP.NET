@@ -1,0 +1,13 @@
+﻿@inject Microsoft.Extensions.Options.IOptions<Student_PizzaStar.Models.GoogleCaptchaConfig> GoogleCaptchaConfig
+
+<form asp-action="Register" method="post">
+    <!-- твои поля регистрации -->
+
+    <div class="form-group">
+        <div class="g-recaptcha" data-sitekey="@GoogleCaptchaConfig.Value.SiteKey"></div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Зарегистрироваться</button>
+</form>
+
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>

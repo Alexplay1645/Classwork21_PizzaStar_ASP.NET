@@ -1,0 +1,17 @@
+﻿@model Student_PizzaStar.Models.AdminSettings
+
+<h2>Настройки</h2>
+
+@if (ViewBag.Success != null)
+{
+    <div class="alert alert-success">@ViewBag.Success</div>
+}
+
+<form asp-action="Settings" method="post">
+    <div class="form-group">
+        <label>Контактный Email</label>
+        <input asp-for="ContactEmail" class="form-control" />
+        <span asp-validation-for="ContactEmail" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-success">Сохранить</button>
+</form>

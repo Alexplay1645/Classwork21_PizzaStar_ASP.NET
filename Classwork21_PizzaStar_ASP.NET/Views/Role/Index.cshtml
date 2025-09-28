@@ -1,0 +1,26 @@
+﻿@model IEnumerable<Microsoft.AspNetCore.Identity.IdentityRole>
+
+<h2>Список ролей</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Создать роль</a>
+</p>
+
+<table class="table">
+    <tr>
+        <th>Название</th>
+        <th>Действия</th>
+    </tr>
+    @foreach (var role in Model)
+    {
+        <tr>
+            <td>@role.Name</td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@role.Id" class="btn btn-warning">Редактировать</a>
+                <form asp-action="Delete" asp-route-id="@role.Id" method="post" style="display:inline">
+                    <button type="submit" class="btn btn-danger">Удалить</button>
+                </form>
+            </td>
+        </tr>
+    }
+</table>

@@ -1,0 +1,12 @@
+﻿@model Microsoft.AspNetCore.Identity.IdentityRole
+
+<h2>Редактировать роль</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" name="id" value="@Model.Id" />
+    <div class="form-group">
+        <label>Название роли</label>
+        <input type="text" name="roleName" value="@Model.Name" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-success">Сохранить</button>
+</form>
